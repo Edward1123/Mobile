@@ -1,0 +1,668 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="Main" VisualBasic.Settings="{x:Null}" sap2010:WorkflowViewState.IdRef="ActivityBuilder_1" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:s="clr-namespace:System;assembly=System.Private.CoreLib" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:sd="clr-namespace:System.Data;assembly=System.Data.Common" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:uix="http://schemas.uipath.com/workflow/activities/uix" xmlns:umae="clr-namespace:UiPath.Mail.Activities.Enums;assembly=UiPath.Mail.Activities" xmlns:usau="clr-namespace:UiPath.Shared.Activities.Utils;assembly=UiPath.Mail.Activities" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <TextExpression.NamespacesForImplementation>
+    <sco:Collection x:TypeArguments="x:String">
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>UiPath.Mail</x:String>
+      <x:String>UiPath.Mail.Activities.Enums</x:String>
+      <x:String>UiPath.Shared.Activities.Utils</x:String>
+      <x:String>UiPath.Mail.Outlook.Activities</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>UiPath.Mail.Activities</x:String>
+      <x:String>System.Reflection</x:String>
+      <x:String>System.Linq.Expressions</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>UiPath.UIAutomationCore.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Enums</x:String>
+      <x:String>UiPath.UIAutomationNext.Models</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities</x:String>
+      <x:String>UiPath.Platform.ObjectLibrary</x:String>
+      <x:String>UiPath.Platform.SyncObjects</x:String>
+      <x:String>UiPath.UIAutomationNext.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Models.CV</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>GlobalConstantsNamespace</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities.Models</x:String>
+      <x:String>System.ComponentModel</x:String>
+      <x:String>System.Xml.Serialization</x:String>
+      <x:String>UiPath.UIAutomationNext.Models.ExtractData</x:String>
+      <x:String>UiPath.Excel</x:String>
+      <x:String>UiPath.Platform.ResourceHandling</x:String>
+      <x:String>UiPath.Excel.Activities</x:String>
+    </sco:Collection>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <sco:Collection x:TypeArguments="AssemblyReference">
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>PresentationCore</AssemblyReference>
+      <AssemblyReference>PresentationFramework</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System.Data.Common</AssemblyReference>
+      <AssemblyReference>System.Data.DataSetExtensions</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Drawing.Common</AssemblyReference>
+      <AssemblyReference>System.Drawing.Primitives</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Net.Mail</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>UiPath.Mail</AssemblyReference>
+      <AssemblyReference>UiPath.Mail.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Mail.Activities.Design</AssemblyReference>
+      <AssemblyReference>System.Reflection.DispatchProxy</AssemblyReference>
+      <AssemblyReference>System.Reflection.TypeExtensions</AssemblyReference>
+      <AssemblyReference>System.Reflection.Metadata</AssemblyReference>
+      <AssemblyReference>System.Reflection.MetadataLoadContext</AssemblyReference>
+      <AssemblyReference>System.Memory.Data</AssemblyReference>
+      <AssemblyReference>System.Console</AssemblyReference>
+      <AssemblyReference>System.Security.Permissions</AssemblyReference>
+      <AssemblyReference>System.Configuration.ConfigurationManager</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.Memory</AssemblyReference>
+      <AssemblyReference>System.Private.Uri</AssemblyReference>
+      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Linq.Async</AssemblyReference>
+      <AssemblyReference>System.Collections</AssemblyReference>
+      <AssemblyReference>System.Collections.NonGeneric</AssemblyReference>
+      <AssemblyReference>System.Linq.Expressions</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationCore</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>System.CodeDom</AssemblyReference>
+      <AssemblyReference>Microsoft.VisualBasic.Forms</AssemblyReference>
+      <AssemblyReference>Microsoft.VisualBasic.Core</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.EventBasedAsync</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Primitives</AssemblyReference>
+      <AssemblyReference>System.Private.Xml</AssemblyReference>
+      <AssemblyReference>UiPath.Excel</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities.Design</AssemblyReference>
+      <AssemblyReference>System.Data.SqlClient</AssemblyReference>
+      <AssemblyReference>NPOI.Core</AssemblyReference>
+    </sco:Collection>
+  </TextExpression.ReferencesForImplementation>
+  <Sequence DisplayName="Main Sequence" sap:VirtualizedContainerService.HintSize="1233,4822" sap2010:WorkflowViewState.IdRef="Sequence_1">
+    <Sequence.Variables>
+      <Variable x:TypeArguments="x:String" Name="make" />
+      <Variable x:TypeArguments="x:String" Name="contentfilter" />
+      <Variable x:TypeArguments="s:String[]" Name="lines" />
+      <Variable x:TypeArguments="x:String" Name="model" />
+      <Variable x:TypeArguments="x:String" Name="yearTo" />
+    </Sequence.Variables>
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <uix:NApplicationCard DisplayName="Browser - Schimbare Limba" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="556,1542" sap2010:WorkflowViewState.IdRef="NApplicationCard_7" InteractionMode="DebuggerApi" ScopeGuid="e3bc7d09-d48c-4460-9c0d-023650aad678">
+      <uix:NApplicationCard.Body>
+        <ActivityAction x:TypeArguments="x:Object">
+          <ActivityAction.Argument>
+            <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+          </ActivityAction.Argument>
+          <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="486,1252" sap2010:WorkflowViewState.IdRef="Sequence_8">
+            <Sequence.Variables>
+              <Variable x:TypeArguments="x:Boolean" Name="popupExist" />
+            </Sequence.Variables>
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+            <ui:UiElementExists DisplayName="Element Exists 'BUTTON'" Exists="[popupExist]" sap:VirtualizedContainerService.HintSize="452,139" sap2010:WorkflowViewState.IdRef="UiElementExists_1">
+              <ui:UiElementExists.Target>
+                <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="e60f0885-38d2-4320-903c-21b8b7cae0f0" InformativeScreenshot="901b06f9e1c5fb5a8d587baae45fd211" Selector="&lt;webctrl tag='BUTTON' aaname='Einverstanden' /&gt;" TimeoutMS="5000" WaitForReady="COMPLETE" />
+              </ui:UiElementExists.Target>
+            </ui:UiElementExists>
+            <If Condition="[popupExist]" sap:VirtualizedContainerService.HintSize="452,507" sap2010:WorkflowViewState.IdRef="If_10">
+              <If.Then>
+                <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="450,278" sap2010:WorkflowViewState.IdRef="Sequence_41">
+                  <sap:WorkflowViewStateService.ViewState>
+                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                    </scg:Dictionary>
+                  </sap:WorkflowViewStateService.ViewState>
+                  <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Einverstanden'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,218" sap2010:WorkflowViewState.IdRef="NClick_16" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="e3bc7d09-d48c-4460-9c0d-023650aad678" Version="V5">
+                    <uix:NClick.Target>
+                      <uix:TargetAnchorable BrowserURL="mobile.de" CVScreenId="bdff994d-8506-4a89-8d28-36a01bf971af" ContentHash="gKNzHRYq2E2S77JGMQSQ7g" CvElementArea="1071, 761, 213, 42" CvTextArea="1131, 774, 95, 13" CvTextArgument="Einverstanden" CvType="Button" DesignTimeRectangle="1074, 763, 209, 38" ElementType="Button" FullSelectorArgument="&lt;webctrl tag='BUTTON' aaname='Einverstanden' /&gt;" Guid="5d860e4c-49d0-42fd-a60c-9e63cbb8eb5f" InformativeScreenshot="c286d3d6b09c1678be9a8a7cbe17c850.png" Reference="_Vsh7B49vUyMVphYEovEoA/5j3Fs0eNp0-HCpO14d7WvA" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Autos &amp;amp; mehr: Gebrauchtwagen &amp;amp; Neuwagen kaufen » mobile.de' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive" />
+                    </uix:NClick.Target>
+                    <uix:NClick.VerifyOptions>
+                      <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears">
+                        <uix:VerifyExecutionOptions.Retry>
+                          <InArgument x:TypeArguments="x:Boolean" />
+                        </uix:VerifyExecutionOptions.Retry>
+                        <uix:VerifyExecutionOptions.Timeout>
+                          <InArgument x:TypeArguments="x:Double" />
+                        </uix:VerifyExecutionOptions.Timeout>
+                      </uix:VerifyExecutionOptions>
+                    </uix:NClick.VerifyOptions>
+                  </uix:NClick>
+                </Sequence>
+              </If.Then>
+              <If.Else>
+                <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="450,90" sap2010:WorkflowViewState.IdRef="Sequence_42">
+                  <sap:WorkflowViewStateService.ViewState>
+                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                    </scg:Dictionary>
+                  </sap:WorkflowViewStateService.ViewState>
+                </Sequence>
+              </If.Else>
+            </If>
+            <ui:CommentOut DisplayName="Comment Out" sap:VirtualizedContainerService.HintSize="452,57" sap2010:WorkflowViewState.IdRef="CommentOut_1">
+              <ui:CommentOut.Body>
+                <Sequence DisplayName="Ignored Activities" sap:VirtualizedContainerService.HintSize="988,402" sap2010:WorkflowViewState.IdRef="Sequence_40">
+                  <sap:WorkflowViewStateService.ViewState>
+                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                    </scg:Dictionary>
+                  </sap:WorkflowViewStateService.ViewState>
+                  <uix:NCheckState DisplayName="Check App State" HealingAgentBehavior="Disabled" sap:VirtualizedContainerService.HintSize="954,342" sap2010:WorkflowViewState.IdRef="NCheckState_2" Version="V5">
+                    <uix:NCheckState.IfExists>
+                      <Sequence DisplayName="Target appears" sap:VirtualizedContainerService.HintSize="450,92" sap2010:WorkflowViewState.IdRef="Sequence_38">
+                        <sap:WorkflowViewStateService.ViewState>
+                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                            <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                          </scg:Dictionary>
+                        </sap:WorkflowViewStateService.ViewState>
+                      </Sequence>
+                    </uix:NCheckState.IfExists>
+                    <uix:NCheckState.IfNotExists>
+                      <Sequence DisplayName="Target does not appear" sap:VirtualizedContainerService.HintSize="450,92" sap2010:WorkflowViewState.IdRef="Sequence_39">
+                        <sap:WorkflowViewStateService.ViewState>
+                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                            <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                          </scg:Dictionary>
+                        </sap:WorkflowViewStateService.ViewState>
+                      </Sequence>
+                    </uix:NCheckState.IfNotExists>
+                  </uix:NCheckState>
+                </Sequence>
+              </ui:CommentOut.Body>
+              <sap:WorkflowViewStateService.ViewState>
+                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                  <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                  <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                </scg:Dictionary>
+              </sap:WorkflowViewStateService.ViewState>
+            </ui:CommentOut>
+            <ui:CommentOut DisplayName="Comment Out" sap:VirtualizedContainerService.HintSize="452,57" sap2010:WorkflowViewState.IdRef="CommentOut_2">
+              <ui:CommentOut.Body>
+                <Sequence DisplayName="Ignored Activities" sap:VirtualizedContainerService.HintSize="450,278" sap2010:WorkflowViewState.IdRef="Sequence_43">
+                  <sap:WorkflowViewStateService.ViewState>
+                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                    </scg:Dictionary>
+                  </sap:WorkflowViewStateService.ViewState>
+                  <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click ''Sprache''" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,218" sap2010:WorkflowViewState.IdRef="NClick_5" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="e3bc7d09-d48c-4460-9c0d-023650aad678" Version="V5">
+                    <uix:NClick.Target>
+                      <uix:TargetAnchorable BrowserURL="mobile.de" CVScreenId="833555de-e954-48f5-b053-88d6aa4400e5" CvElementArea="471, 756, 234, 32" CvType="InputBox" DesignTimeRectangle="674, 758, 28, 28" DesignTimeScaleFactor="1" ElementType="Icon" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;div&amp;gt;footer&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;svg' parentid='root' tag='svg' /&gt;" FuzzySelectorArgument="&lt;webctrl type='' parentid='root' tag='svg' class='ot8M0 dBuQi y1TG6 YgmFC' aaname='' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="8376eb24-a6d7-4b99-8e9f-2c4d6c559220" InformativeScreenshot="e947187c188d38ad7a9db2f89d57a94d.png" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Autos &amp;amp; mehr: Gebrauchtwagen &amp;amp; Neuwagen kaufen » mobile.de' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" Visibility="Interactive">
+                        <uix:TargetAnchorable.Anchors>
+                          <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                            <uix:Target CVScreenId="833555de-e954-48f5-b053-88d6aa4400e5" CvTextArea="470, 736, 56, 16" CvTextArgument="Sprache" CvType="Text" DesignTimeRectangle="472, 734, 231, 23" ElementType="Text" FullSelectorArgument="&lt;webctrl parentid='root' tag='LABEL' /&gt;" FuzzySelectorArgument="&lt;webctrl parentid='root' tag='LABEL' type='' class='cPNAP NcUki nRRP4' aaname='Sprache' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Sprache' /&gt;" Guid="59c2f7eb-4781-4fb1-9d1e-d9d429c51ecf" SearchSteps="FuzzySelector, CV" />
+                          </scg:List>
+                        </uix:TargetAnchorable.Anchors>
+                        <uix:TargetAnchorable.PointOffset>
+                          <uix:PointOffset />
+                        </uix:TargetAnchorable.PointOffset>
+                      </uix:TargetAnchorable>
+                    </uix:NClick.Target>
+                    <uix:NClick.VerifyOptions>
+                      <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears">
+                        <uix:VerifyExecutionOptions.Retry>
+                          <InArgument x:TypeArguments="x:Boolean" />
+                        </uix:VerifyExecutionOptions.Retry>
+                        <uix:VerifyExecutionOptions.Timeout>
+                          <InArgument x:TypeArguments="x:Double" />
+                        </uix:VerifyExecutionOptions.Timeout>
+                      </uix:VerifyExecutionOptions>
+                    </uix:NClick.VerifyOptions>
+                  </uix:NClick>
+                </Sequence>
+              </ui:CommentOut.Body>
+              <sap:WorkflowViewStateService.ViewState>
+                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                  <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                  <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                </scg:Dictionary>
+              </sap:WorkflowViewStateService.ViewState>
+            </ui:CommentOut>
+            <ui:TypeInto AlterIfDisabled="{x:Null}" DelayBefore="{x:Null}" DelayBetweenKeys="{x:Null}" DelayMS="{x:Null}" EmptyField="{x:Null}" SendWindowMessages="{x:Null}" SimulateType="{x:Null}" Activate="True" ClickBeforeTyping="True" DisplayName="Type Into 'SELECT  footer-language...'" sap:VirtualizedContainerService.HintSize="452,188" sap2010:WorkflowViewState.IdRef="TypeInto_1" Text="Engl">
+              <ui:TypeInto.Target>
+                <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="0e69b103-708a-4709-ae3e-91bffbecefd6" InformativeScreenshot="ea972d0672579edbf44b8b59d20a30d4" Selector="&lt;webctrl id='footer-language-switch' tag='SELECT' /&gt;">
+                  <ui:Target.TimeoutMS>
+                    <InArgument x:TypeArguments="x:Int32" />
+                  </ui:Target.TimeoutMS>
+                  <ui:Target.WaitForReady>
+                    <InArgument x:TypeArguments="ui:WaitForReady" />
+                  </ui:Target.WaitForReady>
+                </ui:Target>
+              </ui:TypeInto.Target>
+            </ui:TypeInto>
+            <uix:NKeyboardShortcuts ActivateBefore="True" ClickBeforeMode="None" DisplayName="Keyboard Shortcuts" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="452,242" sap2010:WorkflowViewState.IdRef="NKeyboardShortcuts_2" Shortcuts="[d(hk)][k(enter)][u(hk)]" Version="V5">
+              <uix:NKeyboardShortcuts.VerifyOptions>
+                <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears">
+                  <uix:VerifyExecutionOptions.Retry>
+                    <InArgument x:TypeArguments="x:Boolean" />
+                  </uix:VerifyExecutionOptions.Retry>
+                  <uix:VerifyExecutionOptions.Timeout>
+                    <InArgument x:TypeArguments="x:Double" />
+                  </uix:VerifyExecutionOptions.Timeout>
+                </uix:VerifyExecutionOptions>
+              </uix:NKeyboardShortcuts.VerifyOptions>
+            </uix:NKeyboardShortcuts>
+          </Sequence>
+        </ActivityAction>
+      </uix:NApplicationCard.Body>
+      <uix:NApplicationCard.TargetApp>
+        <uix:TargetApp Area="-8, -8, 1936, 1096" BrowserType="Chrome" ContentHash="ybxG81f5J0-dwTgI26_BGw" IconBase64="iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAABtSURBVDhPY/hlw/AfGZMKRooBZ/dfgbIwAVYDZjWs+G/KEIjChhmS4VCLwidoAIgGYZBGmDgIg9gggNcAGA3SDDMAWQ4E8BoAUwgzANlQog0AAZhmGJ9oA2CK0PkEDcAGcEUl0QbgAkPegP//AZ4KKIq0auGKAAAAAElFTkSuQmCC" InformativeScreenshot="e3d6f03c9898f0cf67abcdf90cfd223c.jpg" Reference="_Vsh7B49vUyMVphYEovEoA/C5Jf7Zny60iA0-Rvd0OV1w" Selector="&lt;html app='chrome.exe' title='Autos &amp;amp; mehr: Gebrauchtwagen &amp;amp; Neuwagen kaufen » mobile.de' /&gt;" Url="https://www.mobile.de/" Version="V2" />
+      </uix:NApplicationCard.TargetApp>
+      <sap:WorkflowViewStateService.ViewState>
+        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+          <x:Boolean x:Key="IsPinned">False</x:Boolean>
+        </scg:Dictionary>
+      </sap:WorkflowViewStateService.ViewState>
+    </uix:NApplicationCard>
+    <If Condition="[Not String.IsNullOrEmpty(make) And Not String.IsNullOrEmpty(model) And Not String.IsNullOrEmpty(yearTo)]" sap:VirtualizedContainerService.HintSize="556,3257" sap2010:WorkflowViewState.IdRef="If_9">
+      <If.Then>
+        <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="554,2726" sap2010:WorkflowViewState.IdRef="Sequence_18">
+          <sap:WorkflowViewStateService.ViewState>
+            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+            </scg:Dictionary>
+          </sap:WorkflowViewStateService.ViewState>
+          <uix:NApplicationCard AttachMode="ByInstance" DisplayName="Chrome Used cars &amp; new cars » mobile.de" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="520,2666" sap2010:WorkflowViewState.IdRef="NApplicationCard_6" InteractionMode="DebuggerApi" ScopeGuid="403e0d3c-106a-4b9e-aea4-0ec92bf8243f" Version="V2">
+            <uix:NApplicationCard.Body>
+              <ActivityAction x:TypeArguments="x:Object">
+                <ActivityAction.Argument>
+                  <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+                </ActivityAction.Argument>
+                <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="486,2425" sap2010:WorkflowViewState.IdRef="Sequence_32">
+                  <Sequence.Variables>
+                    <Variable x:TypeArguments="x:String" Name="oferte" />
+                  </Sequence.Variables>
+                  <sap:WorkflowViewStateService.ViewState>
+                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                    </scg:Dictionary>
+                  </sap:WorkflowViewStateService.ViewState>
+                  <uix:NSelectItem DisplayName="Select Item ''Make''" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="452,190" sap2010:WorkflowViewState.IdRef="NSelectItem_6" Item="[make]" ScopeIdentifier="403e0d3c-106a-4b9e-aea4-0ec92bf8243f" Version="V5">
+                    <uix:NSelectItem.Items>
+                      <scg:List x:TypeArguments="x:String" Capacity="50">
+                        <x:String>Any</x:String>
+                        <x:String>Mercedes-Benz</x:String>
+                        <x:String>BMW</x:String>
+                        <x:String>Audi</x:String>
+                        <x:String>Volkswagen</x:String>
+                        <x:String>Porsche</x:String>
+                        <x:String>Ford</x:String>
+                        <x:String>Skoda</x:String>
+                        <x:String>Opel</x:String>
+                        <x:String>Toyota</x:String>
+                        <x:String>Volvo</x:String>
+                        <x:String>Abarth</x:String>
+                        <x:String>AC</x:String>
+                        <x:String>Acura</x:String>
+                        <x:String>Aiways</x:String>
+                        <x:String>Aixam</x:String>
+                        <x:String>Alfa Romeo</x:String>
+                        <x:String>ALPINA</x:String>
+                        <x:String>Alpine</x:String>
+                        <x:String>Alvis</x:String>
+                        <x:String>Ariel</x:String>
+                        <x:String>Artega</x:String>
+                        <x:String>Asia Motors</x:String>
+                        <x:String>Aston Martin</x:String>
+                        <x:String>Audi</x:String>
+                        <x:String>Austin</x:String>
+                        <x:String>Austin Healey</x:String>
+                        <x:String>Auto Union</x:String>
+                        <x:String>BAIC</x:String>
+                        <x:String>Barkas</x:String>
+                        <x:String>Bentley</x:String>
+                        <x:String>Bizzarrini</x:String>
+                        <x:String>BMW</x:String>
+                        <x:String>Borgward</x:String>
+                        <x:String>Brilliance</x:String>
+                        <x:String>Bugatti</x:String>
+                        <x:String>Buick</x:String>
+                        <x:String>BYD</x:String>
+                        <x:String>Cadillac</x:String>
+                        <x:String>Casalini</x:String>
+                        <x:String>Caterham</x:String>
+                        <x:String>Cenntro</x:String>
+                        <x:String>Chatenet</x:String>
+                        <x:String>Chevrolet</x:String>
+                        <x:String>Chrysler</x:String>
+                        <x:String>Citroën</x:String>
+                        <x:String>Cobra</x:String>
+                        <x:String>Corvette</x:String>
+                        <x:String>Cupra</x:String>
+                        <x:String>Dacia</x:String>
+                      </scg:List>
+                    </uix:NSelectItem.Items>
+                    <uix:NSelectItem.Target>
+                      <uix:TargetAnchorable BrowserURL="mobile.de" CVScreenId="0b7a63e6-ffeb-4848-a956-4a8bc68c6818" CvElementArea="578, 697, 203, 39" CvType="InputBox" DesignTimeRectangle="580, 699, 199, 36" DesignTimeScaleFactor="1" ElementType="DropDown" FullSelectorArgument="&lt;webctrl id='qs-select-make' tag='SELECT' /&gt;" FuzzySelectorArgument="&lt;webctrl id='qs-select-make' tag='SELECT' type='' class='IvGEJ HaBLt kCnNP xEBm1' aaname='Make' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="28545093-8820-431d-b7da-34a982b50400" InformativeScreenshot="9a1f4cfd8bb9c28155994a71b18ddc26.png" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Used cars &amp;amp; new cars » mobile.de' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" Visibility="Interactive">
+                        <uix:TargetAnchorable.Anchors>
+                          <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                            <uix:Target CVScreenId="0b7a63e6-ffeb-4848-a956-4a8bc68c6818" CvTextArea="578, 678, 38, 13" CvTextArgument="Make" CvType="Text" DesignTimeRectangle="580, 676, 199, 23" ElementType="Text" FullSelectorArgument="&lt;webctrl tag='LABEL' /&gt;" FuzzySelectorArgument="&lt;webctrl tag='LABEL' type='' class='cPNAP NcUki' aaname='Make' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Make' /&gt;" Guid="0f456190-f5f1-48f2-b200-f5d38ced6e79" SearchSteps="FuzzySelector, CV" />
+                          </scg:List>
+                        </uix:TargetAnchorable.Anchors>
+                        <uix:TargetAnchorable.PointOffset>
+                          <uix:PointOffset />
+                        </uix:TargetAnchorable.PointOffset>
+                      </uix:TargetAnchorable>
+                    </uix:NSelectItem.Target>
+                  </uix:NSelectItem>
+                  <uix:NSelectItem DisplayName="Select Item 'Model'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="452,190" sap2010:WorkflowViewState.IdRef="NSelectItem_7" Item="[model]" ScopeIdentifier="403e0d3c-106a-4b9e-aea4-0ec92bf8243f" Version="V5">
+                    <uix:NSelectItem.Items>
+                      <scg:List x:TypeArguments="x:String" Capacity="50">
+                        <x:String>Any</x:String>
+                        <x:String>Aerostar</x:String>
+                        <x:String>B-Max</x:String>
+                        <x:String>Bronco</x:String>
+                        <x:String>Bronco Sport</x:String>
+                        <x:String>Capri</x:String>
+                        <x:String>C-Max</x:String>
+                        <x:String>Cougar</x:String>
+                        <x:String>Courier</x:String>
+                        <x:String>Crown</x:String>
+                        <x:String>Econoline</x:String>
+                        <x:String>Econovan</x:String>
+                        <x:String>EcoSport</x:String>
+                        <x:String>Edge</x:String>
+                        <x:String>Escape</x:String>
+                        <x:String>Escort</x:String>
+                        <x:String>Excursion</x:String>
+                        <x:String>Expedition</x:String>
+                        <x:String>Explorer</x:String>
+                        <x:String>Express</x:String>
+                        <x:String>F 100</x:String>
+                        <x:String>F 150</x:String>
+                        <x:String>F 250</x:String>
+                        <x:String>F 350</x:String>
+                        <x:String>Fairlane</x:String>
+                        <x:String>Falcon</x:String>
+                        <x:String>Fiesta</x:String>
+                        <x:String>Flex</x:String>
+                        <x:String>Focus</x:String>
+                        <x:String>Fusion</x:String>
+                        <x:String>Galaxy</x:String>
+                        <x:String>Granada</x:String>
+                        <x:String>Grand C-Max</x:String>
+                        <x:String>Grand Tourneo</x:String>
+                        <x:String>GT</x:String>
+                        <x:String>Ka/Ka+</x:String>
+                        <x:String>Kuga</x:String>
+                        <x:String>Maverick</x:String>
+                        <x:String>Mercury</x:String>
+                        <x:String>Mondeo</x:String>
+                        <x:String>Mustang</x:String>
+                        <x:String>Mustang Mach-E</x:String>
+                        <x:String>Orion</x:String>
+                        <x:String>Probe</x:String>
+                        <x:String>Puma</x:String>
+                        <x:String>Puma Gen-E</x:String>
+                        <x:String>Ranger</x:String>
+                        <x:String>Raptor</x:String>
+                        <x:String>Scorpio</x:String>
+                        <x:String>Sierra</x:String>
+                      </scg:List>
+                    </uix:NSelectItem.Items>
+                    <uix:NSelectItem.Target>
+                      <uix:TargetAnchorable BrowserURL="mobile.de" CVScreenId="c4c4596c-26f9-4516-9bdf-86a31deb192c" ContentHash="2OFngCQXYEeV218uOmsJvA" CvElementArea="794, 697, 206, 40" CvType="InputBox" DesignTimeRectangle="797, 699, 200, 36" ElementType="DropDown" FuzzySelectorArgument="&lt;webctrl id='qs-select-model' tag='SELECT' type='' class='IvGEJ HaBLt kCnNP xEBm1' aaname='Model' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="98ef8a00-7f80-4543-abbb-0185fe75b272" InformativeScreenshot="5dc3b723d5812d536d69ea8556fcdfd2.png" Reference="o3Rokm593kOEbz3D7rxo-A/HdWwxT3KDkWtJKECzXVKrw" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Used cars &amp;amp; new cars » mobile.de' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+                        <uix:TargetAnchorable.Anchors>
+                          <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                            <uix:Target CVScreenId="c4c4596c-26f9-4516-9bdf-86a31deb192c" CvTextArea="796, 678, 42, 13" CvTextArgument="Model" CvType="Text" DesignTimeRectangle="797, 676, 200, 23" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Model' tag='LABEL' type='' class='cPNAP NcUki' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Model' /&gt;" Guid="8b051818-5d5b-43aa-aabd-05c47d5faf2e" SearchSteps="FuzzySelector, CV" />
+                          </scg:List>
+                        </uix:TargetAnchorable.Anchors>
+                      </uix:TargetAnchorable>
+                    </uix:NSelectItem.Target>
+                  </uix:NSelectItem>
+                  <uix:NSelectItem DisplayName="Select Item '1st registration from'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="452,190" sap2010:WorkflowViewState.IdRef="NSelectItem_8" Item="[yearTo]" ScopeIdentifier="403e0d3c-106a-4b9e-aea4-0ec92bf8243f" Version="V5">
+                    <uix:NSelectItem.Items>
+                      <scg:List x:TypeArguments="x:String" Capacity="50">
+                        <x:String>Only Electric Cars</x:String>
+                        <x:String>New cars105,142 listings</x:String>
+                        <x:String>Electric80,788 listings</x:String>
+                        <x:String>E-Bikes25,840 listings</x:String>
+                        <x:String>Leasing27,615 listings</x:String>
+                        <x:String>Online-Kauf13,247 listings</x:String>
+                        <x:String>Fiat 500e119 €mtl.incl. VAT.36 months, 5.000 km per year06/2022Electric87 kW (118 hp)AutomaticBuchholz in der Nordheide</x:String>
+                        <x:String>Peugeot 408212 €mtl.incl. VAT.36 months, 5.000 km per yearPetrol107 kW (145 hp)Automatic5.1 l/100km (comb.) • 115 g CO₂/km (comb.)Oldenburg</x:String>
+                        <x:String>Hyundai i1099 €mtl.incl. VAT.36 months, 5.000 km per yearPetrol46 kW (63 hp)Manual gearbox5.3 l/100km (comb.) • 121 g CO₂/km (comb.)Itzehoe</x:String>
+                        <x:String>Lynk&amp;Co 01227 €mtl.incl. VAT.36 months, 10.000 km per year12/2022Hybrid (petrol/electric)132 kW (179 hp)AutomaticOberhaching</x:String>
+                        <x:String>Opel Mokka159 €mtl.incl. VAT.36 months, 5.000 km per year06/2025Petrol96 kW (131 hp)Automatic6.2 l/100km (comb.) • 140 g CO₂/km (comb.)Buchholz in der Nordheide</x:String>
+                        <x:String>Hyundai TUCSON179 €mtl.incl. VAT.48 months, 5.000 km per yearPetrol118 kW (160 hp)Automatic6.3 l/100km (comb.) • 143 g CO₂/km (comb.)Buchholz in der Nordheide</x:String>
+                        <x:String>Skoda Karoq229 €mtl.incl. VAT.24 months, 10.000 km per yearPetrol110 kW (150 hp)Automatic6.1 l/100km (comb.) • 138 g CO₂/km (comb.)Leverkusen</x:String>
+                        <x:String>Opel Mokka149 €mtl.incl. VAT.24 months, 10.000 km per year04/2023Electric100 kW (136 hp)AutomaticNeuss bei Düsseldorf</x:String>
+                        <x:String>Volkswagen Polo189 €mtl.incl. VAT.24 months, 10.000 km per yearPetrol152 kW (207 hp)Automatic6.5 l/100km (comb.) • 148 g CO₂/km (comb.)---</x:String>
+                        <x:String>Cupra Born266 €mtl.incl. VAT.48 months, 10.000 km per yearElectric150 kW (204 hp)Automatic15.6 kWh/100km (comb.) • 0 g CO₂/km (comb.)---</x:String>
+                        <x:String>Seat Ateca199 €mtl.incl. VAT.24 months, 10.000 km per yearPetrol110 kW (150 hp)Automatic6.5 l/100km (comb.) • 149 g CO₂/km (comb.)München</x:String>
+                        <x:String>Family carsWagons, Vans and SUVs</x:String>
+                        <x:String>First carsunder 7000 €</x:String>
+                        <x:String>Luxury carsSuperior comfort</x:String>
+                        <x:String>Eco-consciousElectric</x:String>
+                        <x:String>Commuter carsSedans and Wagons</x:String>
+                        <x:String>City carsSmall and Coupé</x:String>
+                        <x:String>Stationwagon230,635 listings</x:String>
+                        <x:String>Saloon340,397 listings</x:String>
+                        <x:String>Convertible64,433 listings</x:String>
+                        <x:String>Offroad422,518 listings</x:String>
+                        <x:String>Coupe63,353 listings</x:String>
+                        <x:String>Van141,480 listings</x:String>
+                        <x:String>Small148,120 listings</x:String>
+                        <x:String>About us</x:String>
+                        <x:String>Newsroom</x:String>
+                        <x:String>Careers</x:String>
+                        <x:String>Sustainability</x:String>
+                        <x:String>Advertising</x:String>
+                        <x:String>Contact</x:String>
+                        <x:String>Accessibility Statement</x:String>
+                        <x:String>Imprint</x:String>
+                        <x:String>General Terms and Conditions</x:String>
+                        <x:String>Privacy Policy</x:String>
+                        <x:String>Privacy Settings</x:String>
+                        <x:String>Login</x:String>
+                        <x:String>Register</x:String>
+                        <x:String>Our Offer</x:String>
+                        <x:String>Terms and Conditions</x:String>
+                        <x:String>mobile.de iOS</x:String>
+                        <x:String>mobile.de Android</x:String>
+                        <x:String>automobile.it</x:String>
+                        <x:String>Kleinanzeigen</x:String>
+                        <x:String>Adevinta</x:String>
+                      </scg:List>
+                    </uix:NSelectItem.Items>
+                    <uix:NSelectItem.Target>
+                      <uix:TargetAnchorable BrowserURL="mobile.de" CVScreenId="c4c4596c-26f9-4516-9bdf-86a31deb192c" ContentHash="fsxxWvrPhkOTN9hWGgMGmw" CvElementArea="1012, 697, 204, 39" CvType="InputBox" DesignTimeRectangle="1015, 699, 167, 36" ElementType="InputBox" FuzzySelectorArgument="&lt;webctrl tag='INPUT' type='text' class='xXkKQ DUaZ4 HaBLt UL3LO kCnNP' placeholder='Any' aaname='1st registration from' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="6fd3e7b5-28b0-4f9b-9847-fdb990d62b62" InformativeScreenshot="0cf7d89959413285ebcf49a157677a41.png" IsResponsive="True" Reference="o3Rokm593kOEbz3D7rxo-A/qW61DQITFEaI4S92O35R2Q" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Used cars &amp;amp; new cars » mobile.de' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+                        <uix:TargetAnchorable.Anchors>
+                          <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                            <uix:Target CVScreenId="c4c4596c-26f9-4516-9bdf-86a31deb192c" CvTextArea="1013, 678, 129, 13" CvTextArgument="1st registration from" CvType="Text" DesignTimeRectangle="1015, 676, 199, 23" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='1st registration from' tag='LABEL' type='' class='cPNAP NcUki' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='1st registration from' /&gt;" Guid="ae48106a-7ea2-42bf-bf93-c317a3ad4734" SearchSteps="FuzzySelector, CV" />
+                          </scg:List>
+                        </uix:TargetAnchorable.Anchors>
+                      </uix:TargetAnchorable>
+                    </uix:NSelectItem.Target>
+                  </uix:NSelectItem>
+                  <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click ''94,999 Offers''" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="452,227" sap2010:WorkflowViewState.IdRef="NClick_14" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="403e0d3c-106a-4b9e-aea4-0ec92bf8243f" Version="V5">
+                    <uix:NClick.Target>
+                      <uix:TargetAnchorable BrowserURL="mobile.de" CVScreenId="a3c562df-f59f-4a92-9cf0-1475f1745154" CvElementArea="1230, 772, 205, 41" CvTextArea="1299, 785, 89, 15" CvTextArgument="94,999 Offers" CvType="Button" DesignTimeRectangle="1232, 775, 200, 36" DesignTimeScaleFactor="1" ElementType="Button" FullSelectorArgument="&lt;webctrl aaname='94,999 Offers' parentid='panel-Car' tag='BUTTON' type='button' /&gt;" FuzzySelectorArgument="&lt;webctrl aaname='94,999 Offers' parentid='panel-Car' tag='BUTTON' type='button' class='zTvkQ n59FQ FxqoS fGNmu p7tM_ GYJ4p' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='94,999 Offers' /&gt;" Guid="1e2c593b-2348-4e15-9d33-a320cccd7d24" InformativeScreenshot="5985b523c6a37a6fed92db67c275dad9.png" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Used cars &amp;amp; new cars » mobile.de' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" Visibility="Interactive">
+                        <uix:TargetAnchorable.Anchors>
+                          <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                            <uix:Target CVScreenId="a3c562df-f59f-4a92-9cf0-1475f1745154" CvElementArea="1230, 772, 205, 41" CvTextArea="1299, 785, 46, 15" CvTextArgument="94,999" CvType="Button" DesignTimeRectangle="1302, 784, 42, 17" ElementType="Text" FullSelectorArgument="&lt;webctrl aaname='94,999' parentid='panel-Car' tag='SPAN' /&gt;" FuzzySelectorArgument="&lt;webctrl aaname='94,999' parentid='panel-Car' tag='SPAN' type='' class='' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='94,999' /&gt;" Guid="7bed073a-a9bf-4cf6-875f-9e98d037cf12" SearchSteps="FuzzySelector, CV" />
+                          </scg:List>
+                        </uix:TargetAnchorable.Anchors>
+                        <uix:TargetAnchorable.PointOffset>
+                          <uix:PointOffset />
+                        </uix:TargetAnchorable.PointOffset>
+                      </uix:TargetAnchorable>
+                    </uix:NClick.Target>
+                    <uix:NClick.VerifyOptions>
+                      <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears">
+                        <uix:VerifyExecutionOptions.Retry>
+                          <InArgument x:TypeArguments="x:Boolean" />
+                        </uix:VerifyExecutionOptions.Retry>
+                        <uix:VerifyExecutionOptions.Timeout>
+                          <InArgument x:TypeArguments="x:Double" />
+                        </uix:VerifyExecutionOptions.Timeout>
+                      </uix:VerifyExecutionOptions>
+                    </uix:NClick.VerifyOptions>
+                  </uix:NClick>
+                  <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click ''0 Offers''" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="452,227" sap2010:WorkflowViewState.IdRef="NClick_15" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="403e0d3c-106a-4b9e-aea4-0ec92bf8243f" Version="V5">
+                    <uix:NClick.Target>
+                      <uix:TargetAnchorable BrowserURL="mobile.de" CVScreenId="f9744e0c-2e7b-4347-90d4-9537bea49814" CvElementArea="1229, 772, 205, 41" CvTextArea="1317, 785, 53, 13" CvTextArgument="0 Offers" CvType="Button" DesignTimeRectangle="1232, 775, 200, 36" DesignTimeScaleFactor="1" ElementType="Button" FullSelectorArgument="&lt;webctrl aaname='0 Offers' parentid='panel-Car' tag='BUTTON' type='button' /&gt;" FuzzySelectorArgument="&lt;webctrl aaname='0 Offers' parentid='panel-Car' tag='BUTTON' type='button' class='zTvkQ n59FQ FxqoS fGNmu p7tM_ GYJ4p' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='0 Offers' /&gt;" Guid="f5260057-5b0d-45f3-bbee-f1857b6c3ded" InformativeScreenshot="2746c12770e0dbe209672b9394fb2d87.png" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Used cars &amp;amp; new cars » mobile.de' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" Visibility="Interactive">
+                        <uix:TargetAnchorable.Anchors>
+                          <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                            <uix:Target CVScreenId="f9744e0c-2e7b-4347-90d4-9537bea49814" CvElementArea="1229, 772, 205, 41" CvTextArea="1317, 785, 10, 13" CvTextArgument="0" CvType="Button" DesignTimeRectangle="1319, 784, 8, 17" ElementType="Text" FullSelectorArgument="&lt;webctrl aaname='0' parentid='panel-Car' tag='SPAN' /&gt;" FuzzySelectorArgument="&lt;webctrl aaname='0' parentid='panel-Car' tag='SPAN' type='' class='' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='0' /&gt;" Guid="be6f519a-bd77-499d-85b3-da1b5dee4801" SearchSteps="FuzzySelector, CV" />
+                          </scg:List>
+                        </uix:TargetAnchorable.Anchors>
+                        <uix:TargetAnchorable.PointOffset>
+                          <uix:PointOffset />
+                        </uix:TargetAnchorable.PointOffset>
+                      </uix:TargetAnchorable>
+                    </uix:NClick.Target>
+                    <uix:NClick.VerifyOptions>
+                      <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears">
+                        <uix:VerifyExecutionOptions.Retry>
+                          <InArgument x:TypeArguments="x:Boolean" />
+                        </uix:VerifyExecutionOptions.Retry>
+                        <uix:VerifyExecutionOptions.Timeout>
+                          <InArgument x:TypeArguments="x:Double" />
+                        </uix:VerifyExecutionOptions.Timeout>
+                      </uix:VerifyExecutionOptions>
+                    </uix:NClick.VerifyOptions>
+                  </uix:NClick>
+                  <uix:NGetText DisplayName="Get Text ''0 Offers''" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="452,190" sap2010:WorkflowViewState.IdRef="NGetText_2" ScopeIdentifier="403e0d3c-106a-4b9e-aea4-0ec92bf8243f" TextString="[oferte]" Version="V5">
+                    <uix:NGetText.Target>
+                      <uix:TargetAnchorable BrowserURL="suchen.mobile.de/fahrzeuge/search.html" CVScreenId="88dd3d82-7d90-452a-8dfd-49da20e68712" CvType="AnyWordGroup" DesignTimeRectangle="739, 612, 693, 28" DesignTimeScaleFactor="1" ElementType="Text" FullSelectorArgument="&lt;webctrl tag='H1' /&gt;" FuzzySelectorArgument="&lt;webctrl tag='H1' type='' class='dNpqi lAeeF' matching:class='fuzzy' fuzzylevel:class='0.0' /&gt;" Guid="5b9c2497-dcc9-44e9-bb32-ff84786dc646" InformativeScreenshot="4e7056be3170fff033e852d32e1bc449.png" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Ford Express | Buy a Car at mobile.de' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive">
+                        <uix:TargetAnchorable.PointOffset>
+                          <uix:PointOffset />
+                        </uix:TargetAnchorable.PointOffset>
+                      </uix:TargetAnchorable>
+                    </uix:NGetText.Target>
+                  </uix:NGetText>
+                  <If Condition="[oferte = &quot;0 Offers&quot;]" sap:VirtualizedContainerService.HintSize="452,1149" sap2010:WorkflowViewState.IdRef="If_8">
+                    <If.Then>
+                      <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="450,401" sap2010:WorkflowViewState.IdRef="Sequence_33">
+                        <sap:WorkflowViewStateService.ViewState>
+                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                            <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                          </scg:Dictionary>
+                        </sap:WorkflowViewStateService.ViewState>
+                        <ui:SendOutlookMail Account="{x:Null}" Bcc="{x:Null}" Cc="{x:Null}" ContinueOnError="{x:Null}" MailMessage="{x:Null}" ReplyTo="{x:Null}" TimeoutMS="{x:Null}" UseRichTextEditor="{x:Null}" Body="Salut,&#xA;Am intalnit urmatoarea eroare: &#xA;In urma filtrarilor facute pe Mobile.de, nu am gasit masini cu specificatiile alese.&#xA;" ConnectionMode="LegacyConfiguration" DisplayName="BRE 2" sap:VirtualizedContainerService.HintSize="416,227" sap2010:WorkflowViewState.IdRef="SendOutlookMail_10" Importance="Normal" IsBodyHtml="False" IsDraft="False" Sensitivity="Normal" Subject="No cars on Mobile.de" To="edward.volgyesi@fwfcompany.com" UseISConnection="False">
+                          <ui:SendOutlookMail.ConnectionDetailsBackupSlot>
+                            <usau:BackupSlot x:TypeArguments="umae:ConnectionDetails" StoredValue="{x:Null}">
+                              <usau:BackupSlot.BackupValues>
+                                <scg:Dictionary x:TypeArguments="umae:ConnectionDetails, scg:List(x:Object)" />
+                              </usau:BackupSlot.BackupValues>
+                            </usau:BackupSlot>
+                          </ui:SendOutlookMail.ConnectionDetailsBackupSlot>
+                          <ui:SendOutlookMail.Files>
+                            <scg:List x:TypeArguments="InArgument(x:String)" Capacity="0" />
+                          </ui:SendOutlookMail.Files>
+                        </ui:SendOutlookMail>
+                        <TerminateWorkflow DisplayName="Terminate Workflow" sap:VirtualizedContainerService.HintSize="416,114" sap2010:WorkflowViewState.IdRef="TerminateWorkflow_2" Reason="Procesul s-a oprit după eroare BRE2" />
+                      </Sequence>
+                    </If.Then>
+                    <If.Else>
+                      <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="450,616" sap2010:WorkflowViewState.IdRef="Sequence_34">
+                        <Sequence.Variables>
+                          <Variable x:TypeArguments="sd:DataTable" Name="dt_cars" />
+                        </Sequence.Variables>
+                        <sap:WorkflowViewStateService.ViewState>
+                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                            <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                          </scg:Dictionary>
+                        </sap:WorkflowViewStateService.ViewState>
+                        <uix:NExtractData AppendResults="False" ContinueOnError="True" DisplayName="Extract Table Data 'Extract Table Data'" ExtractDataSettings="&lt;Table xmlns:xsi='http://www.w3.org/2001/XMLSchema-instance' xmlns:xsd='http://www.w3.org/2001/XMLSchema' Type='Structured' AddCvHeader='true' IsScrollEnabled='false'&gt;&#xA;&#x9;&lt;Column xsi:type='DataColumn' ReferenceName='Column0' Name='New column 0'&gt;&#xA;&#x9;&#x9;&lt;IsValidName&gt;true&lt;/IsValidName&gt;&#xA;&#x9;&#x9;&lt;ValidationErrorMessage /&gt;&#xA;&#x9;&#x9;&lt;IsExtra&gt;false&lt;/IsExtra&gt;&#xA;&#x9;&#x9;&lt;CanExtractSimilar&gt;true&lt;/CanExtractSimilar&gt;&#xA;&#x9;&#x9;&lt;Format xsi:type='TextColumnFormat' /&gt;&#xA;&#x9;&lt;/Column&gt;&#xA;&lt;/Table&gt;" ExtractMetadata="&lt;extract&gt;&lt;column exact='1' name='Column0' attr='fulltext'&gt;&lt;webctrl tag='article' /&gt;&lt;webctrl tag='section' idx='1' /&gt;&lt;webctrl tag='div' idx='1' /&gt;&lt;webctrl tag='div' idx='1' /&gt;&lt;webctrl tag='a' idx='1' /&gt;&lt;/column&gt;&lt;/extract&gt;" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,190" sap2010:WorkflowViewState.IdRef="NExtractData_2" LimitExtractionTo="None" MaximumResults="0" ScopeIdentifier="403e0d3c-106a-4b9e-aea4-0ec92bf8243f" Version="V5">
+                          <uix:NExtractData.Target>
+                            <uix:TargetAnchorable BrowserURL="https://suchen.mobile.de/fahrzeuge/search.html?dam=false&amp;fr=1994%3A&amp;isSearchRequest=true&amp;lst=p&amp;ms=9000%3B3%3B%3B&amp;ref=quickSearch&amp;s=Car&amp;vc=Car" ContentHash="D3c1P_4t8k-6kppNRumTcw" DesignTimeRectangle="721, 194, 729, 8880" DesignTimeScaleFactor="1" FullSelectorArgument="&lt;webctrl class='leHcX' parentid='root' tag='DIV' /&gt;" Guid="0dc4a34b-dff7-40ea-a16b-602663b7b77e" InformativeScreenshot="13bf61f0d031a4f6247aa3f24063b378.png" Reference="o3Rokm593kOEbz3D7rxo-A/7-PzUJhMRkisHeHIW2m6aQ" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Ford Bronco | Buy a Car at mobile.de' /&gt;" SearchSteps="Selector" Version="V6" Visibility="Interactive" />
+                          </uix:NExtractData.Target>
+                        </uix:NExtractData>
+                        <ui:WriteRange StartingCell="{x:Null}" WorkbookPathResource="{x:Null}" DataTable="[dt_cars]" DisplayName="Write Range Workbook" sap:VirtualizedContainerService.HintSize="416,148" sap2010:WorkflowViewState.IdRef="WriteRange_2" SheetName="MobileDeReport" WorkbookPath="C:\Users\razva\Desktop\Rapoarte Masini\Raport.xlsx" />
+                        <ui:SendOutlookMail Account="{x:Null}" Bcc="{x:Null}" Cc="{x:Null}" ContinueOnError="{x:Null}" MailMessage="{x:Null}" ReplyTo="{x:Null}" TimeoutMS="{x:Null}" UseRichTextEditor="{x:Null}" AttachmentsCollection="[{&quot;C:\Users\razva\Desktop\Rapoarte Masini\Raport.xlsx&quot;}]" Body="[&quot;Salut,&quot; &amp; vbCrLf &amp; vbCrLf &amp;&#xA;&quot;Atașat găsești lista mașinilor care corespund filtrării din Mobile.de.&quot; &amp; vbCrLf &amp;&#xA;&quot;O zi bună!&quot;]" ConnectionMode="LegacyConfiguration" DisplayName="Trimitere Excel" sap:VirtualizedContainerService.HintSize="416,218" sap2010:WorkflowViewState.IdRef="SendOutlookMail_11" Importance="Normal" IsBodyHtml="False" IsDraft="False" Sensitivity="Normal" Subject="Raport Mobile.de" To="edward.volgyesi@fwfcompany.com" UseISConnection="False">
+                          <ui:SendOutlookMail.ConnectionDetailsBackupSlot>
+                            <usau:BackupSlot x:TypeArguments="umae:ConnectionDetails" StoredValue="{x:Null}">
+                              <usau:BackupSlot.BackupValues>
+                                <scg:Dictionary x:TypeArguments="umae:ConnectionDetails, scg:List(x:Object)" />
+                              </usau:BackupSlot.BackupValues>
+                            </usau:BackupSlot>
+                          </ui:SendOutlookMail.ConnectionDetailsBackupSlot>
+                          <ui:SendOutlookMail.Files>
+                            <scg:List x:TypeArguments="InArgument(x:String)" Capacity="0" />
+                          </ui:SendOutlookMail.Files>
+                        </ui:SendOutlookMail>
+                      </Sequence>
+                    </If.Else>
+                  </If>
+                </Sequence>
+              </ActivityAction>
+            </uix:NApplicationCard.Body>
+            <uix:NApplicationCard.TargetApp>
+              <uix:TargetApp Area="-8, -8, 1936, 1096" BrowserType="Chrome" ContentHash="FOsgBhd6e0-f6CJ1Z6O_mg" IconBase64="iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAABtSURBVDhPY/hlw/AfGZMKRooBZ/dfgbIwAVYDZjWs+G/KEIjChhmS4VCLwidoAIgGYZBGmDgIg9gggNcAGA3SDDMAWQ4E8BoAUwgzANlQog0AAZhmGJ9oA2CK0PkEDcAGcEUl0QbgAkPegP//AZ4KKIq0auGKAAAAAElFTkSuQmCC" InformativeScreenshot="cbc1dea145d07b49c7fde2d3e88c2f5c.jpg" Reference="o3Rokm593kOEbz3D7rxo-A/Ok6XXIsS2EmlVY424WVJDQ" Selector="&lt;html app='chrome.exe' title='Used cars &amp;amp; new cars » mobile.de' /&gt;" Url="https://www.mobile.de/?lang=en" Version="V2" />
+            </uix:NApplicationCard.TargetApp>
+          </uix:NApplicationCard>
+        </Sequence>
+      </If.Then>
+      <If.Else>
+        <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="554,401" sap2010:WorkflowViewState.IdRef="Sequence_19">
+          <sap:WorkflowViewStateService.ViewState>
+            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+            </scg:Dictionary>
+          </sap:WorkflowViewStateService.ViewState>
+          <ui:SendOutlookMail Account="{x:Null}" Bcc="{x:Null}" Cc="{x:Null}" ContinueOnError="{x:Null}" MailMessage="{x:Null}" ReplyTo="{x:Null}" TimeoutMS="{x:Null}" UseRichTextEditor="{x:Null}" Body="Salut,&#xA;&#xA;Am intalnit urmatoarea eroare: &#xA;In urma verificarii sender-ului si a subject-ului, nu am identificat un mail valid pentru procesare.&#xA;" ConnectionMode="LegacyConfiguration" DisplayName="BRE 1" sap:VirtualizedContainerService.HintSize="520,227" sap2010:WorkflowViewState.IdRef="SendOutlookMail_12" Importance="Normal" IsBodyHtml="False" IsDraft="False" Sensitivity="Normal" Subject="No emails on request" To="edward.volgyesi@fwfcompany.com" UseISConnection="False">
+            <ui:SendOutlookMail.ConnectionDetailsBackupSlot>
+              <usau:BackupSlot x:TypeArguments="umae:ConnectionDetails" StoredValue="{x:Null}">
+                <usau:BackupSlot.BackupValues>
+                  <scg:Dictionary x:TypeArguments="umae:ConnectionDetails, scg:List(x:Object)" />
+                </usau:BackupSlot.BackupValues>
+              </usau:BackupSlot>
+            </ui:SendOutlookMail.ConnectionDetailsBackupSlot>
+            <ui:SendOutlookMail.Files>
+              <scg:List x:TypeArguments="InArgument(x:String)" Capacity="0" />
+            </ui:SendOutlookMail.Files>
+          </ui:SendOutlookMail>
+          <TerminateWorkflow DisplayName="Terminate Workflow" sap:VirtualizedContainerService.HintSize="520,114" sap2010:WorkflowViewState.IdRef="TerminateWorkflow_3" Reason="Procesul s-a oprit după eroare BRE1" />
+        </Sequence>
+      </If.Else>
+    </If>
+  </Sequence>
+</Activity>
