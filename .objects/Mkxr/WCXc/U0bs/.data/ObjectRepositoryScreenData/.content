@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryScreenData ContentHash="h17dvtnK_kyPtBZE7QUWpg" Reference="o3Rokm593kOEbz3D7rxo-A/U0bs36Ms5EC2iQWA5iAG3Q" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryScreenData.Data>
+    <TargetApp x:Key="TargetApp" Area="940, 117, 974, 1071" BrowserType="Chrome" ContentHash="BGb_Zis9j0uLp4mJkA8T4w" IconBase64="iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAABtSURBVDhPY/hlw/AfGZMKRooBZ/dfgbIwAVYDZjWs+G/KEIjChhmS4VCLwidoAIgGYZBGmDgIg9gggNcAGA3SDDMAWQ4E8BoAUwgzANlQog0AAZhmGJ9oA2CK0PkEDcAGcEUl0QbgAkPegP//AZ4KKIq0auGKAAAAAElFTkSuQmCC" Reference="o3Rokm593kOEbz3D7rxo-A/U0bs36Ms5EC2iQWA5iAG3Q" Selector="&lt;html app='chrome.exe' title='*mobile.de*' /&gt;" Url="https://suchen.mobile.de/fahrzeuge/detailsuche?dam=false&amp;lst=p&amp;ms=17200%3B%3B45%3B&amp;ref=quickSearch&amp;s=Car&amp;vc=Car&amp;lang=en" Version="V2">
+      <imageRef attrName="InformativeScreenshot" originalValue="a50d30d5891708b481d1c9b71a0f77f5.jpg" xmlns="">0Pj6INHZQ10Owz_-wd1-spg</imageRef>
+    </TargetApp>
+  </ObjectRepositoryScreenData.Data>
+</ObjectRepositoryScreenData>

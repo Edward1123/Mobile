@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="2OFngCQXYEeV218uOmsJvA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="mobile.de" CVScreenId="c4c4596c-26f9-4516-9bdf-86a31deb192c" CvElementArea="794, 697, 206, 40" CvType="InputBox" DesignTimeRectangle="797, 699, 200, 36" ElementType="DropDown" FuzzySelectorArgument="&lt;webctrl id='qs-select-model' tag='SELECT' type='' class='IvGEJ HaBLt kCnNP xEBm1' aaname='Model' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="98ef8a00-7f80-4543-abbb-0185fe75b272" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Used cars &amp;amp; new cars » mobile.de' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="c4c4596c-26f9-4516-9bdf-86a31deb192c" CvTextArea="796, 678, 42, 13" CvTextArgument="Model" CvType="Text" DesignTimeRectangle="797, 676, 200, 23" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Model' tag='LABEL' type='' class='cPNAP NcUki' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Model' /&gt;" Guid="8b051818-5d5b-43aa-aabd-05c47d5faf2e" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="5dc3b723d5812d536d69ea8556fcdfd2.png" xmlns="">0it2bPij1O0qQTA0vBWmv0g</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">SelectItem</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

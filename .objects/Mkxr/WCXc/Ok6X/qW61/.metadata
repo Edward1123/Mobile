@@ -1,0 +1,14 @@
+﻿{
+  "Name": "1st registration from",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "qW61DQITFEaI4S92O35R2Q",
+  "Reference": "o3Rokm593kOEbz3D7rxo-A/qW61DQITFEaI4S92O35R2Q",
+  "ParentRef": "o3Rokm593kOEbz3D7rxo-A/Ok6XXIsS2EmlVY424WVJDQ",
+  "Created": "2025-07-24T18:30:12.9020548Z",
+  "Updated": "2025-07-24T18:30:12.9020548Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

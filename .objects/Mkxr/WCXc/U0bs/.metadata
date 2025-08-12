@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome Car search on mobile.de – find your ve",
+  "Type": "Screen",
+  "Id": "U0bs36Ms5EC2iQWA5iAG3Q",
+  "Reference": "o3Rokm593kOEbz3D7rxo-A/U0bs36Ms5EC2iQWA5iAG3Q",
+  "ParentRef": "o3Rokm593kOEbz3D7rxo-A/WCXcDfody0GQVNSouNa15Q",
+  "Created": "2025-08-04T09:57:00.5502443Z",
+  "Updated": "2025-08-04T09:57:00.5502443Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

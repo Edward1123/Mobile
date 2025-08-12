@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryScreenData ContentHash="FOsgBhd6e0-f6CJ1Z6O_mg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryScreenData.Data>
+    <TargetApp x:Key="TargetApp" Area="-8, -8, 1936, 1096" BrowserType="Chrome" IconBase64="iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAABtSURBVDhPY/hlw/AfGZMKRooBZ/dfgbIwAVYDZjWs+G/KEIjChhmS4VCLwidoAIgGYZBGmDgIg9gggNcAGA3SDDMAWQ4E8BoAUwgzANlQog0AAZhmGJ9oA2CK0PkEDcAGcEUl0QbgAkPegP//AZ4KKIq0auGKAAAAAElFTkSuQmCC" Selector="&lt;html app='chrome.exe' title='Used cars &amp;amp; new cars » mobile.de' /&gt;" Url="https://www.mobile.de/?lang=en" Version="V2">
+      <imageRef attrName="InformativeScreenshot" originalValue="cbc1dea145d07b49c7fde2d3e88c2f5c.jpg" xmlns="">0DeN16R6zP02-ItIMWGxEpw</imageRef>
+    </TargetApp>
+  </ObjectRepositoryScreenData.Data>
+</ObjectRepositoryScreenData>

@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome Mercedes-Benz  Buy a Car at mobile.de",
+  "Type": "Screen",
+  "Id": "m2R4eumTzEqZiUIsZAQylQ",
+  "Reference": "o3Rokm593kOEbz3D7rxo-A/m2R4eumTzEqZiUIsZAQylQ",
+  "ParentRef": "o3Rokm593kOEbz3D7rxo-A/WCXcDfody0GQVNSouNa15Q",
+  "Created": "2025-08-12T15:13:04.4212357Z",
+  "Updated": "2025-08-12T15:13:04.4212357Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.12.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

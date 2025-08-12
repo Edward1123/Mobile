@@ -1,0 +1,17 @@
+﻿{
+  "Name": "Make",
+  "Type": "Element",
+  "TaxonomyType": "Dropdown",
+  "Id": "Qe8Uv3UWOkOr2NoqxH6TVw",
+  "Reference": "o3Rokm593kOEbz3D7rxo-A/Qe8Uv3UWOkOr2NoqxH6TVw",
+  "ParentRef": "o3Rokm593kOEbz3D7rxo-A/U0bs36Ms5EC2iQWA5iAG3Q",
+  "Created": "2025-08-04T10:14:08.1560235Z",
+  "Updated": "2025-08-04T10:16:06.6512025Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

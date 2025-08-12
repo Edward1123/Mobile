@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="fsxxWvrPhkOTN9hWGgMGmw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="mobile.de" CVScreenId="c4c4596c-26f9-4516-9bdf-86a31deb192c" CvElementArea="1012, 697, 204, 39" CvType="InputBox" DesignTimeRectangle="1015, 699, 167, 36" ElementType="InputBox" FuzzySelectorArgument="&lt;webctrl tag='INPUT' type='text' class='xXkKQ DUaZ4 HaBLt UL3LO kCnNP' placeholder='Any' aaname='1st registration from' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="6fd3e7b5-28b0-4f9b-9847-fdb990d62b62" IsResponsive="True" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Used cars &amp;amp; new cars » mobile.de' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="c4c4596c-26f9-4516-9bdf-86a31deb192c" CvTextArea="1013, 678, 129, 13" CvTextArgument="1st registration from" CvType="Text" DesignTimeRectangle="1015, 676, 199, 23" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='1st registration from' tag='LABEL' type='' class='cPNAP NcUki' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='1st registration from' /&gt;" Guid="ae48106a-7ea2-42bf-bf93-c317a3ad4734" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="0cf7d89959413285ebcf49a157677a41.png" xmlns="">0FgttEghoUE2aibnD02j_dA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">SelectItem</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

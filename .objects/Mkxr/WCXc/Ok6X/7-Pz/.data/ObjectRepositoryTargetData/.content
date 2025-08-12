@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="D3c1P_4t8k-6kppNRumTcw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:p="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="https://suchen.mobile.de/fahrzeuge/search.html?dam=false&amp;fr=1994%3A&amp;isSearchRequest=true&amp;lst=p&amp;ms=9000%3B3%3B%3B&amp;ref=quickSearch&amp;s=Car&amp;vc=Car" DesignTimeRectangle="721, 194, 729, 8880" DesignTimeScaleFactor="1" FullSelectorArgument="&lt;webctrl class='leHcX' parentid='root' tag='DIV' /&gt;" Guid="0dc4a34b-dff7-40ea-a16b-602663b7b77e" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Ford Bronco | Buy a Car at mobile.de' /&gt;" SearchSteps="Selector" Version="V6" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="13bf61f0d031a4f6247aa3f24063b378.png" xmlns="">0iwrwmwvq8Uu68NNEQbcKDA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">ExtractData</x:String>
+    <p:InArgument x:TypeArguments="x:String" x:Key="ExtractDataSettings" xml:space="preserve">&lt;Table xmlns:xsi='http://www.w3.org/2001/XMLSchema-instance' xmlns:xsd='http://www.w3.org/2001/XMLSchema' Type='Structured' AddCvHeader='true' IsScrollEnabled='false'&gt;
+	&lt;Column xsi:type='DataColumn' ReferenceName='Column0' Name='New column 0'&gt;
+		&lt;IsValidName&gt;true&lt;/IsValidName&gt;
+		&lt;ValidationErrorMessage /&gt;
+		&lt;IsExtra&gt;false&lt;/IsExtra&gt;
+		&lt;CanExtractSimilar&gt;true&lt;/CanExtractSimilar&gt;
+		&lt;Format xsi:type='TextColumnFormat' /&gt;
+	&lt;/Column&gt;
+&lt;/Table&gt;</p:InArgument>
+    <x:Null x:Key="NextLinkTarget" />
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="_Td80uWYbE-3zcpV-Me5nQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="suchen.mobile.de/fahrzeuge/detailsuche" CVScreenId="9e52108b-d181-4f69-99c1-c8b194d47e41" CvElementArea="405, 513, 263, 47" CvType="InputBox" DesignTimeRectangle="404, 513, 264, 48" ElementType="DropDown" FuzzySelectorArgument="&lt;webctrl id='make-incl-0' tag='SELECT' type='' class='IvGEJ HaBLt kCnNP xEBm1' aaname='Make' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="308ca945-92e4-4936-b996-5be130ba87ed" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Car search on mobile.de – find your vehicle quick and easy' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="9e52108b-d181-4f69-99c1-c8b194d47e41" CvTextArea="404, 490, 47, 16" CvTextArgument="Make" CvType="Text" DesignTimeRectangle="406, 515, 260, 45" ElementType="Text" FullSelectorArgument="&lt;webctrl tag='SELECT' aaname='Make' /&gt;" Guid="5e2c962b-2fba-43e7-a6ab-c7d7e5b4f57c" SearchSteps="Selector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="cd626d28a4103efaa8e9125b3d132ba3.png" xmlns="">0eb-FiMrNpEWjfSwut-Z0cA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">SelectItem</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>
